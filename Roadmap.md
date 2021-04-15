@@ -1,5 +1,3 @@
-Welcome to the lv-toml wiki!
-
 # Roadmap 
 ## v2.1.0
 Target date : 2021-04-16
